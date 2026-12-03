@@ -26,11 +26,11 @@ h1 {
 
 body {
   background-image: url('images/fish.png');
-  background-color: blue;
+  background-color: red;
   background-position: top;
   /* Always provide a background color in case the image fails to load */
   background-attachment: fixed;
-  background-size: 50%;
+  background-size: 10%;
   background-repeat: repeat;
 }
 
